@@ -25,7 +25,7 @@ export const Hero = () => {
 
           <div className="btn-section">
             <a href="#contact">Get In Touch </a>
-            <a href="Brazesh_Guragain_Resume.pdf" download>
+            <a href="Resumev1.pdf" download>
               <i className="fa-solid fa-download"></i>
               Download Resume
             </a>

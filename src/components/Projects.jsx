@@ -1,10 +1,10 @@
 import React from "react";
 import timeImage from "../assets/timetracker.png";
-import contactList from "../assets/c-list.JPG";
+// import contactList from "../assets/c-list.JPG";
 import aiprompt from "../assets/aiprompt.png";
-import port from "../assets/portfolio.png";
-import weather from "../assets/weather.JPG";
-import cine from "../assets/cine.png";
+// import port from "../assets/portfolio.png";
+// import weather from "../assets/weather.JPG";
+// import cine from "../assets/cine.png";
 import aussie from "../assets/Aussie.png";
 import capitalView from "../assets/dashboard.png";
 import roster from "../assets/admin-dashboard.png";
@@ -73,52 +73,52 @@ export const Projects = () => {
       goLive: "https://ai-prompt-diff.vercel.app/",
     },
 
-    {
-      image: contactList,
-      title: "Random User Generator",
-      desc: " Dynamic contact directory using RandomUser API to generate realistic profiles with search & filter.",
-      toolOne: "HTML ",
-      toolTwo: "CSS",
-      toolThree: "Javascript",
-      toolFour: "Random user API",
-      github: "https://github.com/bguragain1023-web/Contact-list",
-      goLive: "https://contact-list-seven.vercel.app/",
-    },
+    // {
+    //   image: contactList,
+    //   title: "Random User Generator",
+    //   desc: " Dynamic contact directory using RandomUser API to generate realistic profiles with search & filter.",
+    //   toolOne: "HTML ",
+    //   toolTwo: "CSS",
+    //   toolThree: "Javascript",
+    //   toolFour: "Random user API",
+    //   github: "https://github.com/bguragain1023-web/Contact-list",
+    //   goLive: "https://contact-list-seven.vercel.app/",
+    // },
 
-    {
-      image: weather,
-      title: "Weather App",
-      desc: " A React application that fetches real-time weather data from the OpenWeatherMap API, displaying current conditions and a 5-day forecast for any city in the world, with dynamic backgrounds that change based on the live weather condition..",
-      toolOne: "React ",
-      toolTwo: "CSS",
-      toolThree: "Javascript",
-      toolFour: "OpenWeather API",
-      github: "https://github.com/bguragain1023-web/Weather-app",
-      goLive: "https://weather-app-pearl-two-35.vercel.app/",
-    },
+    // {
+    //   image: weather,
+    //   title: "Weather App",
+    //   desc: " A React application that fetches real-time weather data from the OpenWeatherMap API, displaying current conditions and a 5-day forecast for any city in the world, with dynamic backgrounds that change based on the live weather condition..",
+    //   toolOne: "React ",
+    //   toolTwo: "CSS",
+    //   toolThree: "Javascript",
+    //   toolFour: "OpenWeather API",
+    //   github: "https://github.com/bguragain1023-web/Weather-app",
+    //   goLive: "https://weather-app-pearl-two-35.vercel.app/",
+    // },
 
-    {
-      image: port,
-      title: "Portfolio",
-      desc: "Personal developer portfolio built with React. Designed and built from scratch with a fully responsive layout, smooth animations, and a hamburger navigation menu for small screens. Showcases my projects, skills, and background — with a downloadable resume and direct contact options.",
-      toolOne: "React ",
-      toolTwo: "CSS",
-      toolThree: "Javascript",
-      github: "https://github.com/bguragain1023-web/Brazesh-Guragain",
-      goLive: "https://www.brazeshguragain.com/",
-    },
+    // {
+    //   image: port,
+    //   title: "Portfolio",
+    //   desc: "Personal developer portfolio built with React. Designed and built from scratch with a fully responsive layout, smooth animations, and a hamburger navigation menu for small screens. Showcases my projects, skills, and background — with a downloadable resume and direct contact options.",
+    //   toolOne: "React ",
+    //   toolTwo: "CSS",
+    //   toolThree: "Javascript",
+    //   github: "https://github.com/bguragain1023-web/Brazesh-Guragain",
+    //   goLive: "https://www.brazeshguragain.com/",
+    // },
 
-    {
-      image: cine,
-      title: "CineTrail",
-      desc: "CineTrail is a React-based movie discovery app powered by the TMDB API. Browse popular, trending, and genre-based movies, watch trailers in a modal overlay, and save your favourites to a persistent watchlist — all in one place, no login required.",
-      toolOne: "React ",
-      toolTwo: "CSS",
-      toolThree: "Javascript",
-      toolFour: "TMDB API",
-      github: "https://github.com/bguragain1023-web/CineTrial",
-      goLive: "https://cine-trial.vercel.app",
-    },
+    // {
+    //   image: cine,
+    //   title: "CineTrail",
+    //   desc: "CineTrail is a React-based movie discovery app powered by the TMDB API. Browse popular, trending, and genre-based movies, watch trailers in a modal overlay, and save your favourites to a persistent watchlist — all in one place, no login required.",
+    //   toolOne: "React ",
+    //   toolTwo: "CSS",
+    //   toolThree: "Javascript",
+    //   toolFour: "TMDB API",
+    //   github: "https://github.com/bguragain1023-web/CineTrial",
+    //   goLive: "https://cine-trial.vercel.app",
+    // },
   ];
   return (
     <>
