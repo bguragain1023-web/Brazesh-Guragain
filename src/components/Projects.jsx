@@ -7,12 +7,25 @@ import weather from "../assets/weather.JPG";
 import cine from "../assets/cine.png";
 import aussie from "../assets/Aussie.png";
 import capitalView from "../assets/dashboard.png";
+import roster from "../assets/admin-dashboard.png";
 
 import { Title } from "./Title";
 import { Card } from "./Card";
 
 export const Projects = () => {
   const projects = [
+    {
+      image: roster,
+      title: "RosterView",
+      desc: "A TypeScript rostering app for support work teams, inspired by my time as a support worker. Manage shifts, request swaps and leave, and give admins, coordinators, team leaders and workers the right level of access, so everyone knows who's supporting whom, and when.",
+      toolOne: "React ",
+      toolTwo: "Typescript",
+      toolThree: "Express, node.js",
+      toolFour: "mongodb",
+      github: "https://github.com/bguragain1023-web/RosterView-backend",
+      goLive: "https://rosterview-frontend.vercel.app/",
+    },
+
     {
       image: aussie,
       title: "AussIe In Worldcup2026",
