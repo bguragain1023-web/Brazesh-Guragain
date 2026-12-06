@@ -10,13 +10,10 @@ const profile = {
   location: "Brisbane, Queensland",
   education: "M.Tech Software Engineering",
   focus: "MERN stack & AI integration",
-  lookingFor: "Junior Full Stack Developer role",
+  lookingFor: " Full Stack Developer role",
   openToWork: true,
 };
 
-// JSON.stringify turns the object into real, valid JSON text.
-// split("\n") breaks it into an array of lines, e.g.
-// ['{', '  "name": "Brazesh Guragain",', ..., '}']
 const jsonLines = JSON.stringify(profile, null, 2).split("\n");
 
 // Animation speed (milliseconds)
@@ -28,7 +25,7 @@ const TOTAL_STEPS = COMMAND.length + jsonLines.length;
 
 // If the visitor turned on "reduce motion" in their OS, skip the animation
 const reduceMotion = window.matchMedia(
-  "(prefers-reduced-motion: reduce)"
+  "(prefers-reduced-motion: reduce)",
 ).matches;
 
 // Adds colours to one JSON line, like VS Code does

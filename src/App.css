@@ -86,9 +86,15 @@ nav {
 
 /* Hero section */
 .hero {
-  margin-top: 20px;
-  padding: 3rem;
+  margin-top: auto;
+  padding: 1rem;
+  padding-left: 3rem;
   color: var(--text-color);
+  /* two columns: text on the left, you + terminal on the right */
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: center;
 }
 /* left side */
 .info {
@@ -182,61 +188,47 @@ nav {
   }
 }
 
-/* Hero layout: name on top, photo + terminal, then intro */
-.hero-name,
-.hero-intro {
-  text-align: center;
+/* left column: smaller bio text so it fits half the width */
+.hero-text .desc {
+  font-size: 20px;
+  letter-spacing: 1px;
 }
 
-/* photo and terminal side by side */
-.hero-media {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 3rem;
-  margin: 4rem 0 3rem; /* extra top space for the photo pop-out effect */
-}
-
-/* keep the long bio readable when centered */
-.hero-intro .desc {
-  max-width: 900px;
-  margin: 0 auto 2rem;
-}
-
-.hero-intro .btn-section {
-  justify-content: center;
-}
-
-/* right section */
-.image-div {
-  flex: none;
-  width: 280px; /* was 350px */
-  height: 320px; /* was 399px */
-  border: 4px solid var(--text-color);
-  border-radius: 12px;
-  overflow: visible;
+/* right column: photo behind, terminal in front */
+.hero-visual {
   position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
-.top-img {
-  height: 131%;
-  width: 100%;
-  object-fit: cover;
-  object-position: center top;
+
+/* your cut-out photo, no frame */
+.hero-photo {
+  width: 300px;
+  max-width: 80%;
   display: block;
   position: relative;
-  top: -45px;
-  margin: 0 auto;
-
-  animation: riseup 0.8s ease-in-out;
+  z-index: 1;
+  animation: appear 2s ease-in-out;
 }
-@keyframes riseup {
-  0% {
-    top: 60px;
-    opacity: 0;
-  }
-  100% {
-    top: -60px;
-    opacity: 1;
+
+/* the terminal overlaps the lower part of the photo and is tilted,
+   so it looks like you're holding it */
+.hero-visual .terminal {
+  position: relative;
+  z-index: 2;
+  max-width: 500px;
+  margin-top: -100px; /* was -160px: less overlap, shows more of you */
+  transform: rotate(-4deg);
+  box-shadow:
+    0 30px 60px rgba(0, 0, 0, 0.55),
+    var(--shadow);
+}
+
+/* tablets: not enough room for two columns, so stack them */
+@media (max-width: 991px) {
+  .hero {
+    grid-template-columns: 1fr;
   }
 }
 
@@ -766,8 +758,15 @@ footer {
   }
   /* Hero  */
 
-  .hero-media {
-    flex-direction: column; /* stack photo above terminal on phones */
+  .hero {
+    padding: 1.5rem;
+  }
+  .hero-photo {
+    width: 220px;
+  }
+  .hero-visual .terminal {
+    margin-top: -70px; /* was -110px */
+    transform: rotate(-2deg); /* less tilt on small screens */
   }
   .terminal-body {
     font-size: 0.75rem; /* smaller code text on phones */
