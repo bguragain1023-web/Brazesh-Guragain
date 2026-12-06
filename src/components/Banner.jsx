@@ -7,19 +7,21 @@ export const Banner = () => {
         <div className="banner-boxes d-flex justify-content-between  ">
           <div className="banner-box d-flex justify-content-center align-items-center flex-column">
             <span className="banner-top">10+ </span>
-            <span className="banner-mid">Projects Built</span>
-            <span className="banner-last">& Counting</span>
+            <span className="banner-mid">Live Projects</span>
+            <span className="banner-last">Top 5 featured below</span>
           </div>
 
           <div className="banner-box d-flex justify-content-center align-items-center flex-column">
             <span className="banner-top">3 </span>
-            <span className="banner-mid">AI Integration</span>
-            <span className="banner-last">Open AI and Anthropic</span>
+            <span className="banner-mid">AI Apps</span>
+            <span className="banner-last">
+              Chatbot, model comparison & finance tips
+            </span>
           </div>
           <div className="banner-box d-flex justify-content-center align-items-center flex-column">
-            <span className="banner-top">1+ Years</span>
-            <span className="banner-mid">Experience</span>
-            <span className="banner-last">Building and Learning</span>
+            <span className="banner-top">3+ Years</span>
+            <span className="banner-mid">Support & Retail</span>
+            <span className="banner-last">Real users, real pressure</span>
           </div>
           <div className="banner-box d-flex justify-content-center align-items-center flex-column">
             <span className="banner-top">M.TECH</span>
