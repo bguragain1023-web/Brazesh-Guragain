@@ -4,8 +4,8 @@ import { Title } from "./Title";
 export const Skills = () => {
   return (
     <>
-      <div className="title mt-5" id="skills">
-        SKILLS
+      <div className=" pt-5 mt-5" id="skills">
+        <Title title="Skills" />
       </div>
       <div className="skill-wrapper container d-flex mt-2 align-items-center">
         <div className="skill-section p-3  ">
@@ -112,78 +112,6 @@ export const Skills = () => {
                 <span className="skill-item">
                   <i className="fa-solid fa-code"></i> VS Code
                 </span>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div className="terminal mt-2">
-          <div className="terminal-bar">
-            <div className="icon">
-              <div className="dot r"></div>
-              <div className="dot y"></div>
-              <div className="dot g"></div>
-            </div>
-            <div className="file-name">brazesh.json</div>
-          </div>
-          <div className="terminal-body">
-            <div className="code text-white">
-              <span className="text-danger">{"{"}</span>
-              <div className="code-line">
-                <span className="v-name">"name"</span>
-                <span>:</span>
-                <span className="value">"Brazesh"</span>,
-                <br />
-              </div>
-              <div className="code-line">
-                <span className="v-name">"role"</span>
-                <span>:</span>
-                <span className="value">"Full Stack Developer"</span>,
-                <br />
-              </div>
-              <div className="code-line">
-                <span className="v-name">"location"</span>
-                <span>:</span>
-                <span className="value">"Brisbane, Queensland"</span>,
-                <br />
-              </div>
-              <div className="code-line">
-                <span className="v-name">"education"</span>
-                <span>:</span>
-                <span className="value">"M.Tech software Engineering"</span>,
-                <br />
-              </div>
-              <div className="code-line">
-                <span className="v-name">"frontendSkills"</span>
-                <span>:</span>
-                <span className="value">
-                  ["HTML" , "CSS", "JavaScript", "React", " TypeScript"]
-                </span>
-                ,
-                <br />
-              </div>
-              <div className="code-line">
-                <span className="v-name">"backendSkills"</span>
-                <span>:</span>
-                <span className="value">
-                  ["node.js" , "express", "mongoDB", "REST API"]
-                </span>
-                ,
-                <br />
-              </div>
-
-              <div className="code-line">
-                <span className="v-name">"openToWork"</span>
-                <span>:</span>
-                <span className="value">true</span>,
-                <br />
-              </div>
-              <span className="text-danger">{"}"}</span>
-
-              <div>
-                <span className="text-white">$ </span>{" "}
-                <span className="text-white">node brazesh.js</span>
-                <span className="t-cursor"> </span>
               </div>
             </div>
           </div>

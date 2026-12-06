@@ -13,13 +13,13 @@ export const Goup = () => {
     return () => {
       window.removeEventListener("scroll", handleOnScrollY);
     };
-  });
+  }, []);
 
   return (
     <>
       {scrollYPosition > 800 && (
         <a href="#hero">
-          <div className="goup d-flex justify-content-center align-items.center ">
+          <div className="goup d-flex justify-content-center align-items-center ">
             <i className="fa-solid fa-angle-up"></i>
           </div>
         </a>

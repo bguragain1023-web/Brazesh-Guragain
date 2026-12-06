@@ -25,7 +25,7 @@ export const About = () => {
 
           <p>
             Before going all-in on dev, I spent 3+ years in support work and
-            retail — which developed my skills in cross-team communicate,
+            retail — which developed my skills in cross-team communication,
             staying calm under pressure, and building with true user empathy.
             These are skills I bring into every engineering team.
           </p>
