@@ -601,15 +601,18 @@ nav {
 
 /* about me  */
 
-.about-name {
-  color: aquamarine;
-  font-size: 3rem;
-}
 .bio p {
   color: var(--text-color);
-  line-height: 2.2;
-  letter-spacing: 3px;
+  line-height: 1.8;
+  letter-spacing: 0.5px;
   font-size: 1.1rem;
+}
+
+/* soccer photo: never wider than 600px on laptops */
+.image-box img {
+  width: 100%;
+  max-width: 600px;
+  height: auto;
 }
 
 .hobbies-icon {
@@ -831,14 +834,10 @@ footer {
 
   /* About me Section */
 
-  .about-name {
-    color: aquamarine;
-    font-size: 2rem;
-  }
   .bio p {
     color: var(--text-color);
-    line-height: 2.2;
-    letter-spacing: 3px;
+    line-height: 1.8;
+    letter-spacing: 0.5px;
     font-size: 0.9rem;
   }
   .image-box img {

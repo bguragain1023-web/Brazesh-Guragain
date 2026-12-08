@@ -1,6 +1,6 @@
 import React from "react";
-import myPic from "../assets/me.png";
 import { Title } from "./Title";
+import soccer from "../assets/soccerPlay.png";
 
 export const About = () => {
   return (
@@ -10,42 +10,38 @@ export const About = () => {
       <div className="bio d-flex flex-column-reverse flex-md-row container gap-3">
         <div className="left-side text-white pt-5">
           <p>
-            Hey — I'm Brazesh. I build fast, functional web apps from frontend
-            to backend — using React, JavaScript, Node.js, MongoDB and AI
-            integration. I've shipped 10+ projects including API-driven apps,
-            interactive React tools, and a fully responsive portfolio — and
-            currently deep diving into AI to build products that are actually
-            intelligent.
+            I've wanted to be a programmer for as long as I can remember. That's
+            why I studied a Bachelor of Computer Applications, and then a Master
+            of Technology in Software Engineering at Federation University.
           </p>
           <p>
-            I hold a Master of Technology in Software Engineering from
-            Federation University and I'm currently deep in a full stack
-            bootcamp building real things end to end.
+            Then life got in the way. Between COVID and the long road to
+            permanent residency, I spent the next few years in support work and
+            retail. It wasn't the plan, but it taught me things I bring to every
+            project: staying calm under pressure, explaining things clearly and
+            building for real people.
           </p>
-
           <p>
-            Before going all-in on dev, I spent 3+ years in support work and
-            retail — which developed my skills in cross-team communication,
-            staying calm under pressure, and building with true user empathy.
-            These are skills I bring into every engineering team.
+            Now I'm an Australian permanent resident and back to what I always
+            wanted to do. I'm currently finishing a full stack bootcamp,
+            building MERN apps from end to end and bringing AI into them.
           </p>
-          <p>Based in Brisbane, Queensland — open to new opportunities.</p>
+          <p>
+            I'm looking for a junior full stack role in Brisbane, in a team
+            where I can keep learning and ship real things.
+          </p>
 
           <div className="hobbies d-flex flex-wrap gap-4">
             <span className="hobbies-icon">
-              <i className="fa-solid fa-code "></i>
-              coding
+              <i className="fa-solid fa-futbol"></i>
+              Playing soccer
             </span>
             <span className="hobbies-icon">
-              <i className="fa-solid fa-microchip "></i>
-              AI and Tech
+              <i className="fa-solid fa-tv"></i>
+              Watching soccer
             </span>
             <span className="hobbies-icon">
-              <i className="fa-solid fa-futbol "></i>
-              Football
-            </span>
-            <span className="hobbies-icon">
-              <i className="fa-solid fa-person-swimming "></i>
+              <i className="fa-solid fa-person-swimming"></i>
               Swimming
             </span>
           </div>
@@ -53,7 +49,7 @@ export const About = () => {
 
         <div className="right-side d-flex justify-content-center align-items-center text-center ">
           <div className="image-box">
-            <img src={myPic} alt="Brazesh" />
+            <img src={soccer} alt="Brazesh playing soccer" />
           </div>
         </div>
       </div>
