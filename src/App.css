@@ -516,6 +516,11 @@ nav {
   line-height: 1.05;
 }
 
+/* gold "A" and "I" in the AussIe title, Socceroos kit gold */
+.gold-letter {
+  color: #ffcd00;
+}
+
 .card-desc {
   font-size: 14px;
   color: #555;
