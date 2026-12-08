@@ -921,13 +921,22 @@ footer {
   }
   /*  Contact me  */
   .contact-card {
+    width: auto; /* Bootstrap's .container sets 100%, which plus the side margins was wider than the screen */
     margin: 32px 16px;
-    padding: 40px 16px;
+    padding: 40px 24px;
   }
   .contact-heading {
-    font-size: 2rem;
+    font-size: 1.6rem;
+  }
+  .contact-text {
+    font-size: 0.95rem;
   }
   .email-box {
-    font-size: 1rem;
+    font-size: 0.9rem;
+    padding: 8px 8px 8px 14px;
+  }
+  .contact-btn {
+    padding: 8px 14px;
+    font-size: 0.9rem;
   }
 }
